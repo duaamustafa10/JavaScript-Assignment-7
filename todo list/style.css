@@ -1,0 +1,54 @@
+body {
+
+    min-height: 100vh;
+
+    background: #f1f5f9;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 20px;
+
+}
+
+
+.todo-card {
+
+    max-width: 600px;
+    width: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+
+}
+
+
+.todo-header {
+
+    height: 180px;
+
+    background:
+        linear-gradient(rgba(37, 37, 37, 0.7),
+            rgba(125, 125, 126, 0.7)),
+        url("https://static.vecteezy.com/system/resources/previews/035/635/297/original/bulletin-board-hanging-on-brick-wall-full-of-tasks-on-sticky-note-cards-and-hands-development-team-work-agenda-to-do-list-illustration-in-flat-style-vector.jpg") center/cover;
+
+    color: white;
+
+}
+
+
+.task:hover {
+
+    background: #f8f9fa;
+
+}
+
+
+.completed {
+
+    text-decoration: line-through;
+    color: gray;
+
+}
